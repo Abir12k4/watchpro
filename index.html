@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Watch Pro is a modern ad-blocking browser for a cleaner browsing and video experience.">
+<title>Watch Pro - Browse Without Limits</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:#fff;color:#172033;line-height:1.6}
+a{text-decoration:none;color:inherit}
+.navbar{height:82px;padding:0 8%;display:flex;align-items:center;justify-content:space-between;background:#fff;border-bottom:1px solid #edf0f5;position:sticky;top:0;z-index:100}
+.logo{display:flex;align-items:center;gap:11px;font-size:25px;font-weight:800;color:#172033}
+.logo img{width:43px;height:43px;object-fit:contain;border-radius:10px}
+.logo span{color:#2563eb}
+.nav-links{display:flex;gap:32px}
+.nav-links a{font-size:14px;font-weight:600;color:#596579;transition:.2s}
+.nav-links a:hover{color:#2563eb}
+.download-btn{background:#2563eb;color:white;padding:12px 22px;border-radius:9px;font-weight:700;font-size:14px;transition:.25s}
+.download-btn:hover,.primary-btn:hover{background:#174bc0;transform:translateY(-2px);box-shadow:0 8px 20px #2563eb30}
+.hero{padding:95px 10%;min-height:650px;display:flex;align-items:center;justify-content:space-between;gap:60px;background:linear-gradient(180deg,#f7faff,#fff)}
+.hero-content{max-width:570px}
+.tag{display:inline-block;background:#eaf1ff;color:#2563eb;padding:8px 15px;border-radius:30px;font-size:12px;font-weight:800;letter-spacing:1px}
+.hero h1{font-size:clamp(43px,5.5vw,68px);line-height:1.12;letter-spacing:-2px;margin:25px 0;color:#14213d}
+.hero h1 span{color:#2563eb}
+.hero-content>p{font-size:17px;color:#647086;line-height:1.9;max-width:520px}
+.hero-buttons{display:flex;align-items:center;gap:15px;margin-top:32px;flex-wrap:wrap}
+.primary-btn{display:inline-block;background:#2563eb;color:white;padding:16px 26px;border-radius:10px;font-weight:700;transition:.25s}
+.secondary-btn{display:inline-block;background:#fff;border:1px solid #dce3ee;color:#26344b;padding:15px 25px;border-radius:10px;font-weight:700;transition:.25s}
+.secondary-btn:hover{border-color:#2563eb;color:#2563eb}
+.hero-note{font-size:12px!important;color:#98a2b3!important;margin-top:23px}
+.hero-image{width:40%;max-width:380px;display:flex;justify-content:center}
+.hero-image img{width:100%;max-height:530px;object-fit:contain;border-radius:22px;filter:drop-shadow(0 20px 30px #17203318)}
+.section{padding:95px 10%}
+.section-heading{text-align:center;margin:0 auto 55px}
+.section-heading span{color:#2563eb;font-size:12px;font-weight:800;letter-spacing:2px}
+.section-heading h2{font-size:38px;color:#172033;margin:12px 0}
+.section-heading p{color:#7b879a;font-size:15px}
+.features{background:#f7f9fc}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.feature-card{padding:32px 27px;background:white;border:1px solid #e9edf4;border-radius:16px;transition:.25s}
+.feature-card:hover{transform:translateY(-6px);box-shadow:0 15px 35px #1720330c;border-color:#c6d7ff}
+.feature-icon{width:53px;height:53px;border-radius:14px;background:#edf3ff;display:flex;align-items:center;justify-content:center;font-size:25px;margin-bottom:22px}
+.feature-card h3{font-size:19px;margin-bottom:10px;color:#172033}
+.feature-card p{font-size:14px;color:#7b879a;line-height:1.8}
+.gallery{background:white}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px;align-items:start}
+.gallery-item{background:#f5f7fb;border:1px solid #e9edf4;border-radius:17px;padding:15px;overflow:hidden;transition:.25s}
+.gallery-item:hover{transform:translateY(-5px);box-shadow:0 15px 30px #17203312}
+.gallery-item img{display:block;width:100%;height:auto;max-height:550px;object-fit:contain;border-radius:10px}
+.gallery-item p{text-align:center;color:#536176;font-size:13px;font-weight:700;margin-top:13px}
+.download-section{padding:90px 20px;text-align:center;background:#f0f5ff}
+.download-section h2{font-size:38px;color:#172033;margin-bottom:12px}
+.download-section p{color:#718096;margin-bottom:28px}
+.download-info{font-size:12px;color:#8792a4;margin-top:17px}
+footer{padding:45px 20px;text-align:center;background:#fff;border-top:1px solid #edf0f5}
+.footer-logo{font-size:25px;font-weight:800;color:#172033}
+.footer-logo span{color:#2563eb}
+footer p{font-size:13px;color:#8993a4;margin-top:10px}
+@media(max-width:850px){
+.navbar{padding:15px 5%;height:auto;flex-wrap:wrap;gap:15px}
+.nav-links{order:3;width:100%;justify-content:center;gap:24px}
+.hero{padding:70px 7%;flex-direction:column;text-align:center}
+.hero-content{max-width:600px}
+.hero-content>p{margin:auto}
+.hero-buttons{justify-content:center}
+.hero-image{width:75%;max-width:340px}
+.feature-grid{grid-template-columns:1fr 1fr}
+.gallery-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:550px){
+.logo{font-size:21px}
+.logo img{width:36px;height:36px}
+.download-btn{padding:11px 13px;font-size:12px}
+.nav-links{gap:19px}
+.nav-links a{font-size:12px}
+.hero h1{font-size:43px}
+.hero{padding:60px 6%}
+.section{padding:70px 6%}
+.feature-grid,.gallery-grid{grid-template-columns:1fr}
+.section-heading h2,.download-section h2{font-size:30px}
+.hero-image{width:85%}
+}
+</style>
+</head>
+<body>
+<header class="navbar">
+<a href="#home" class="logo">
+<img src="./logo.png" alt="Watch Pro Logo">
+Watch<span>Pro</span>
+</a>
+<nav class="nav-links">
+<a href="#home">Home</a>
+<a href="#features">Features</a>
+<a href="#gallery">Screenshots</a>
+</nav>
+<a href="./PINKMAN.apk" class="download-btn" download>↓ Download APK</a>
+</header>
+<section class="hero" id="home">
+<div class="hero-content">
+<span class="tag">YOUR BROWSER. YOUR FREEDOM.</span>
+<h1>Browse More.<br><span>Watch Without Ads.</span></h1>
+<p>Meet Watch Pro, your modern ad-blocking web browser. Enjoy cleaner browsing, fewer interruptions and a better video-watching experience.</p>
+<div class="hero-buttons">
+<a href="./PINKMAN.apk" class="primary-btn" download>Download Watch Pro ↓</a>
+<a href="#gallery" class="secondary-btn">Explore Browser</a>
+</div>
+<p class="hero-note">Android Browser · APK Download · Modern Experience</p>
+</div>
+<div class="hero-image">
+<img src="./screenshot1.jpg" alt="Watch Pro browser preview">
+</div>
+</section>
+<section class="section features" id="features">
+<div class="section-heading">
+<span>THE WATCH PRO EXPERIENCE</span>
+<h2>Browse Without Distractions</h2>
+<p>Everything you need for a cleaner browsing experience.</p>
+</div>
+<div class="feature-grid">
+<div class="feature-card">
+<div class="feature-icon">🛡️</div>
+<h3>Ad Blocking</h3>
+<p>Block supported advertisements while browsing and enjoy a cleaner web experience.</p>
+</div>
+<div class="feature-card">
+<div class="feature-icon">▶️</div>
+<h3>Ad-Free Video Experience</h3>
+<p>Watch videos with fewer advertising interruptions on supported websites.</p>
+</div>
+<div class="feature-card">
+<div class="feature-icon">⚡</div>
+<h3>Fast Browsing</h3>
+<p>Enjoy a clean and responsive browser interface for your everyday browsing.</p>
+</div>
+<div class="feature-card">
+<div class="feature-icon">🌐</div>
+<h3>Web Freedom</h3>
+<p>Explore your favourite websites through one convenient browser.</p>
+</div>
+<div class="feature-card">
+<div class="feature-icon">🎨</div>
+<h3>Modern Interface</h3>
+<p>A minimal and beautiful interface designed to make browsing simple.</p>
+</div>
+<div class="feature-card">
+<div class="feature-icon">📱</div>
+<h3>Android Ready</h3>
+<p>Install Watch Pro directly on your Android smartphone using the APK.</p>
+</div>
+</div>
+</section>
+<section class="section gallery" id="gallery">
+<div class="section-heading">
+<span>TAKE A CLOSER LOOK</span>
+<h2>Meet Your New Browser</h2>
+<p>Explore the Watch Pro interface.</p>
+</div>
+<div class="gallery-grid">
+<div class="gallery-item">
+<img src="./screenshot1.jpg" alt="Watch Pro home screen">
+<p>Home Screen</p>
+</div>
+<div class="gallery-item">
+<img src="./screenshot2.jpg" alt="Watch Pro browser screen">
+<p>Browsing Experience</p>
+</div>
+<div class="gallery-item">
+<img src="./screenshot3.jpg" alt="Watch Pro application screen">
+<p>Browser Features</p>
+</div>
+</div>
+</section>
+<section class="download-section">
+<h2>Ready for a Better Web?</h2>
+<p>Download Watch Pro and experience a cleaner way to browse.</p>
+<a href="./PINKMAN.apk" class="primary-btn" download>↓ Download Watch Pro APK</a>
+<p class="download-info">Android Application · Direct APK Download</p>
+</section>
+<footer>
+<div class="footer-logo">Watch<span>Pro</span></div>
+<p>Browse freely. Watch comfortably.</p>
+<p>© 2026 Watch Pro. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
